@@ -1,0 +1,14 @@
+streamlit
+numpy
+pandas
+opencv-python
+Pillow
+plotly
+sqlalchemy
+pymysql
+cryptography
+python-dotenv
+tqdm
+onnxruntime
+insightface
+mysql-connector-python
